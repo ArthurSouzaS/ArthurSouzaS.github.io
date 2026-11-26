@@ -12,7 +12,7 @@ Estudante de **Desenvolvimento de Sistemas no SENAI**. Meu principal projeto é 
 
 - **Protutal** (TCC): plataforma de tutoria entre alunos com API em Node.js, Prisma e PostgreSQL, front em Next.js e app em React Native.
 - **Foco Estudos**: app de organização de estudos com tarefas por matéria, timer Pomodoro e dashboard de tempo estudado. Feito com Next.js, React, TypeScript, SCSS Modules e Vitest. [Código](https://github.com/ArthurSouzaS/foco-estudos) · [Site](https://arthursouzas.github.io/foco-estudos)
-- **Carrossel 3D**: carrossel de imagens feito em aula sobre colaboração com Git e GitHub.
+- **Pixel Runner**: jogo de plataforma 2D em pixel art para o navegador, com 3 mundos, chefes, modo infinito, speedrun com fantasma e PWA offline. Feito com Phaser 3, TypeScript, Vite e Vitest. [Código](https://github.com/ArthurSouzaS/pixel-runner) · [Jogar](https://arthursouzas.github.io/pixel-runner)
 
 ## Funcionalidades
 
